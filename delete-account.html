@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Account - Subi</title>
+    <meta name="description" content="Request account deletion for Subi - Smart Subscription Manager App">
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo-link">
+                <img src="assets/images/logo.png" alt="Subi Logo" class="logo">
+                <span class="logo-text">Subi</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#features" class="nav-link">Features</a></li>
+                <li><a href="index.html#download" class="nav-link">Download</a></li>
+                <li><a href="privacy.html" class="nav-link">Privacy</a></li>
+                <li><a href="support.html" class="nav-link">Support</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <span class="section-badge delete-badge">Account Deletion</span>
+            <h1 class="section-title">Delete Your Account</h1>
+            <p class="section-subtitle">We're sorry to see you go. Please fill out the form below to request account deletion.</p>
+        </div>
+    </section>
+
+    <!-- Delete Account Form -->
+    <section class="page-content">
+        <div class="content-wrapper">
+            <!-- Warning Box -->
+            <div class="warning-box">
+                <div class="warning-icon">⚠️</div>
+                <div class="warning-content">
+                    <h3>Before you continue</h3>
+                    <p>Deleting your account will permanently remove:</p>
+                    <ul>
+                        <li>All your subscription data</li>
+                        <li>All your transaction history</li>
+                        <li>All your investment records</li>
+                        <li>All your financial goals</li>
+                        <li>All your bank account information</li>
+                        <li>Your user profile and preferences</li>
+                    </ul>
+                    <p><strong>This action cannot be undone.</strong></p>
+                </div>
+            </div>
+
+            <div class="section-header" style="margin: 40px 0;">
+                <h2 class="section-title" style="font-size: 1.75rem;">Request Account Deletion</h2>
+                <p class="section-subtitle">Fill out the form below and we'll process your request within 48 hours.</p>
+            </div>
+
+            <form class="delete-form" id="deleteForm">
+                <div class="form-group">
+                    <label for="email">Email Address <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" required placeholder="Enter the email associated with your account">
+                </div>
+
+                <div class="form-group">
+                    <label for="reason">Reason for Leaving (Optional)</label>
+                    <select id="reason" name="reason">
+                        <option value="">Select a reason...</option>
+                        <option value="not-using">I'm not using the app anymore</option>
+                        <option value="found-alternative">I found a better alternative</option>
+                        <option value="too-complicated">The app is too complicated</option>
+                        <option value="missing-features">Missing features I need</option>
+                        <option value="privacy-concerns">Privacy concerns</option>
+                        <option value="too-expensive">Too expensive</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group" id="otherReasonGroup" style="display: none;">
+                    <label for="otherReason">Please specify</label>
+                    <textarea id="otherReason" name="otherReason" placeholder="Tell us more about why you're leaving..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="feedback">Additional Feedback (Optional)</label>
+                    <textarea id="feedback" name="feedback" placeholder="Is there anything we could have done better?"></textarea>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="confirm" name="confirm" required>
+                        <span class="checkmark"></span>
+                        <span>I understand that this action is permanent and all my data will be deleted.</span>
+                    </label>
+                </div>
+
+                <button type="submit" class="submit-btn delete-btn">
+                    <span>Request Account Deletion</span>
+                </button>
+            </form>
+
+            <div style="text-align: center; margin-top: 40px;">
+                <p style="color: var(--text-secondary);">Changed your mind?</p>
+                <p><a href="index.html" style="color: var(--primary-green); font-weight: 600; text-decoration: none;">Go back to home page</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="assets/images/logo.png" alt="Subi Logo" class="footer-logo">
+                    <p class="footer-tagline">Your smart financial companion</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>App</h4>
+                        <a href="index.html#features">Features</a>
+                        <a href="index.html#download">Download</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <a href="privacy.html">Privacy Policy</a>
+                        <a href="support.html">Support</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Subi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Show/hide other reason textarea
+        document.getElementById('reason').addEventListener('change', function() {
+            const otherGroup = document.getElementById('otherReasonGroup');
+            otherGroup.style.display = this.value === 'other' ? 'block' : 'none';
+        });
+
+        // Form submission
+        document.getElementById('deleteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const email = document.getElementById('email').value;
+            const reason = document.getElementById('reason').value;
+            const otherReason = document.getElementById('otherReason').value;
+            const feedback = document.getElementById('feedback').value;
+            const confirm = document.getElementById('confirm').checked;
+
+            if (!confirm) {
+                alert('Please confirm that you understand this action is permanent.');
+                return;
+            }
+
+            // Build email body
+            let body = `Account Deletion Request\n\n`;
+            body += `Email: ${email}\n\n`;
+
+            if (reason) {
+                const reasonText = document.getElementById('reason').options[document.getElementById('reason').selectedIndex].text;
+                body += `Reason: ${reasonText}\n`;
+                if (reason === 'other' && otherReason) {
+                    body += `Details: ${otherReason}\n`;
+                }
+                body += `\n`;
+            }
+
+            if (feedback) {
+                body += `Feedback: ${feedback}\n\n`;
+            }
+
+            body += `---\nThis account deletion request was submitted from the Subi website.`;
+
+            // Create mailto link
+            const subject = encodeURIComponent(`Account Deletion Request - ${email}`);
+            const encodedBody = encodeURIComponent(body);
+            const mailtoLink = `mailto:7oughapps1@gmail.com?subject=${subject}&body=${encodedBody}`;
+
+            // Open email client
+            window.location.href = mailtoLink;
+        });
+    </script>
+</body>
+</html>

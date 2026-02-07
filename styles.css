@@ -1098,3 +1098,180 @@ section {
     line-height: 1.7;
     margin: 0;
 }
+
+/* ============================================
+   DELETE ACCOUNT PAGE
+   ============================================ */
+.delete-badge {
+    background: rgba(255, 59, 48, 0.1);
+    color: var(--error);
+}
+
+.warning-box {
+    display: flex;
+    gap: 16px;
+    padding: 24px;
+    background: rgba(255, 59, 48, 0.05);
+    border: 1px solid rgba(255, 59, 48, 0.2);
+    border-radius: var(--radius-lg);
+    margin-bottom: 24px;
+}
+
+.warning-icon {
+    font-size: 2rem;
+    flex-shrink: 0;
+}
+
+.warning-content h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--error);
+    margin-bottom: 12px;
+}
+
+.warning-content p {
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.warning-content ul {
+    padding-left: 20px;
+    margin-bottom: 12px;
+}
+
+.warning-content ul li {
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+    line-height: 1.5;
+}
+
+.warning-content strong {
+    color: var(--error);
+}
+
+.delete-form {
+    background: var(--bg-light);
+    padding: 40px;
+    border-radius: var(--radius-xl);
+    border: 1px solid var(--border-light);
+}
+
+.delete-form select {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    font-size: 1rem;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    background: white;
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%236B7280' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+}
+
+.delete-form select:focus {
+    outline: none;
+    border-color: var(--primary-green);
+    box-shadow: 0 0 0 3px rgba(91, 154, 91, 0.1);
+}
+
+.required {
+    color: var(--error);
+}
+
+.checkbox-group {
+    margin-bottom: 24px;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    cursor: pointer;
+    accent-color: var(--primary-green);
+}
+
+.delete-btn {
+    background: linear-gradient(135deg, #FF3B30 0%, #FF6B6B 100%);
+}
+
+.delete-btn:hover {
+    background: linear-gradient(135deg, #E62E25 0%, #FF5252 100%);
+}
+
+.btn-danger {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 28px;
+    background: linear-gradient(135deg, #FF3B30 0%, #FF6B6B 100%);
+    color: white;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 59, 48, 0.25);
+}
+
+.btn-danger:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 59, 48, 0.35);
+}
+
+.delete-account-card {
+    text-align: center;
+    padding: 48px;
+    background: var(--bg-light);
+    border-radius: var(--radius-xl);
+    border: 1px solid var(--border-light);
+}
+
+.delete-account-icon {
+    font-size: 3rem;
+    margin-bottom: 16px;
+}
+
+.delete-account-card h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 12px;
+}
+
+.delete-account-card p {
+    color: var(--text-secondary);
+    margin-bottom: 24px;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media (max-width: 768px) {
+    .warning-box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .delete-form {
+        padding: 24px;
+    }
+
+    .delete-account-card {
+        padding: 32px 24px;
+    }
+}
