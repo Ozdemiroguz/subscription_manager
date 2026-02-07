@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - Subi</title>
+    <meta name="description" content="Get help and support for Subi - Smart Subscription Manager App">
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo-link">
+                <img src="assets/images/logo.png" alt="Subi Logo" class="logo">
+                <span class="logo-text">Subi</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#features" class="nav-link">Features</a></li>
+                <li><a href="index.html#download" class="nav-link">Download</a></li>
+                <li><a href="privacy.html" class="nav-link">Privacy</a></li>
+                <li><a href="support.html" class="nav-link">Support</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <span class="section-badge">Help Center</span>
+            <h1 class="section-title">How Can We Help?</h1>
+            <p class="section-subtitle">Find answers to common questions or get in touch with our support team.</p>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="page-content">
+        <div class="content-wrapper">
+            <div class="section-header" style="margin-bottom: 40px;">
+                <h2 class="section-title" style="font-size: 1.75rem;">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3>How do I add a new subscription?</h3>
+                    <p>From the Home screen, tap the "+" button or go to the Subscriptions section. Fill in the subscription details including name, amount, billing frequency, and start date. You can also set a usage rating and add notes.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Can I track subscriptions in different currencies?</h3>
+                    <p>Yes! Subi supports 14 different currencies. You can set the currency for each subscription individually, making it perfect for international users or tracking foreign services.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>What is the Usage Rating feature?</h3>
+                    <p>Usage Rating helps you evaluate if a subscription is worth keeping. Rate each service from 1-5, and Subi's mascot will show different expressions based on your rating. This helps you identify subscriptions you might want to cancel.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>How do I track shared subscriptions?</h3>
+                    <p>When adding or editing a subscription, enable "Shared Plan" and enter the number of people sharing. Subi will automatically calculate your per-person cost.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Is my financial data secure?</h3>
+                    <p>Absolutely. Your data is stored locally on your device by default. If you enable cloud sync, all data is encrypted before being transmitted and stored securely. We never sell or share your financial information.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>How do I set up payment reminders?</h3>
+                    <p>When creating or editing a transaction, enable "Reminder" and choose how many days before the payment you'd like to be notified. Make sure notifications are enabled for Subi in your device settings.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Can I export my data?</h3>
+                    <p>Yes, you can export your data from the Profile section. Go to Profile > Account > Export Data to download your financial information.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>How do I track investments?</h3>
+                    <p>Go to the Invest tab and tap "Add Investment". Enter the investment name, type (stock, crypto, gold, etc.), quantity, and purchase price. You can update the current price anytime to track your gains or losses.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>What are Financial Goals?</h3>
+                    <p>Financial Goals help you save for specific targets. Set a goal name, target amount, and optionally a deadline. Add funds to your goal over time and watch your progress with visual indicators.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>How do I change the app theme?</h3>
+                    <p>Go to Profile > Theme and choose between System (follows your device setting), Light, or Dark mode.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="page-content" style="background: var(--bg-light);">
+        <div class="content-wrapper">
+            <div class="section-header" style="margin-bottom: 40px;">
+                <h2 class="section-title" style="font-size: 1.75rem;">Still Need Help?</h2>
+                <p class="section-subtitle">Send us a message and we'll get back to you as soon as possible.</p>
+            </div>
+
+            <form class="contact-form" action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your name">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required placeholder="Enter your email">
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required placeholder="What's this about?">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required placeholder="Describe your issue or question in detail..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+
+            <div style="text-align: center; margin-top: 40px;">
+                <p style="color: var(--text-secondary);">Or email us directly at:</p>
+                <p><a href="mailto:7oughapps1@gmail.com" style="color: var(--primary-green); font-weight: 600; text-decoration: none;">7oughapps1@gmail.com</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="assets/images/logo.png" alt="Subi Logo" class="footer-logo">
+                    <p class="footer-tagline">Your smart financial companion</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>App</h4>
+                        <a href="index.html#features">Features</a>
+                        <a href="index.html#download">Download</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <a href="privacy.html">Privacy Policy</a>
+                        <a href="support.html">Support</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Subi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
